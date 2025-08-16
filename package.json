@@ -1,0 +1,33 @@
+{
+  "name": "react-native-walletsecure",
+  "version": "1.0.0",
+  "description": "Secure wallet key storage with Android BiometricPrompt + Keystore",
+  "main": "index.ts",
+  "react-native": {
+    "android": "android"
+  },
+  "files": [
+    "index.ts",
+    "android/"
+  ],
+  "keywords": [
+    "react-native",
+    "biometric",
+    "secure",
+    "wallet",
+    "keystore"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "react": ">=18",
+    "react-native": ">=0.72"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.10",
+    "@types/react-native": "^0.73.0",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "react-native-walletsecure": "file:../react-native-walletsecure"
+  }
+}
